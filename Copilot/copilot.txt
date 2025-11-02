@@ -1,0 +1,53 @@
+Copilot 
+
+🐍 1. PyWars
+
+Subtítulo: A guerra dos frameworks e bibliotecas
+
+    Trocadilho com Star Wars. Ideal para episódios que comparam Django vs Flask, Pandas vs Polars, etc.
+
+🧙‍♂️ 2. O Senhor dos Decorators
+
+Subtítulo: Aventuras épicas no código Python
+
+    Referência direta a Senhor dos Anéis. Perfeito para explorar recursos avançados como decorators, metaclasses e magia funcional.
+
+🦸‍♀️ 3. SuperPy
+
+Subtítulo: Poderes secretos do Python revelados
+
+    Inspirado em Supergirl. Foca em dicas poderosas, hacks e truques que fazem o dev se sentir um super-herói.
+
+🧟‍♂️ 4. The Walking Script
+
+Subtítulo: Zumbificando códigos legados em Python
+
+    Paródia de The Walking Dead. Ideal para episódios sobre refatoração, manutenção de sistemas antigos e sobrevivência no mundo corporativo.
+
+🧠 5. Stranger Strings
+
+Subtítulo: Mistérios e bugs do mundo Python
+
+    Trocadilho com Stranger Things. Para episódios que exploram erros bizarros, comportamentos inesperados e curiosidades do Python.
+
+
+
+
+
+
+
+
+
+
+🎙️ [INTRODUÇÃO]
+
+Fala, galera nerd! Se você já tentou entender um código antigo em Python e sentiu que tava lendo um feitiço em latim... então você tá no lugar certo! Hoje a gente vai invadir os bastidores do mundo Python e descobrir como sobreviver aos códigos zumbificados que ainda rodam por aí. Pega seu café, ajeita os fones, porque o script tá vivo — e ele quer seu cérebro! 😱
+🐍 [CURIOSIDADE 1]
+
+Você sabia que o Python tem um comando chamado import this? Quando você digita isso no terminal, aparece o “Zen do Python”: uma lista com 19 frases que resumem a filosofia da linguagem. Tipo: “Belo é melhor que feio” e “Simples é melhor que complexo”. É quase um código de honra dos devs Python. E o mais legal? Não serve pra nada no código, mas serve pra tudo na vida de quem programa!
+🛠️ [CURIOSIDADE 2]
+
+Agora, se você tá começando e quer uma ajudinha pra organizar seu projeto, dá uma olhada no Jupyter Notebook. Ele é tipo um caderno mágico onde você escreve código, vê o resultado na hora e ainda pode colocar explicações no meio. É ótimo pra estudar, testar ideias e até mostrar seu trabalho pra outras pessoas. E o melhor: roda direto no navegador, sem complicação.
+👋 [FINALIZAÇÃO]
+
+Então é isso, sobreviventes do apocalipse Python! Se você curtiu essas dicas, compartilha com aquele amigo que ainda acha que código legado é coisa de filme de terror. Eu sou a Bruh e esse foi o The Walking Script dessa semana. Até o próximo episódio — e cuidado com os zumbis do código! 🧟‍♂️
